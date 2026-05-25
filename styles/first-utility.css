@@ -6,6 +6,11 @@
     gap: 1rem;
 }
 
-.margin-16{
-    margin: 1rem;
+.margin-32{
+    margin: 2rem;
+}
+
+.align-center{
+    align-items: center;
+    justify-content: center;
 }
