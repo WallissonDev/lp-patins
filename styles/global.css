@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font: inherit;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root{
+    /* Mark */
+    --snitap-sun: ##FFCD1E;
+    --snitap-sky-mid: #06B6D4;
+    --snitap-sky-light: #67E8F9;
+    --snitap-joy-mid: #DB2777;
+    --snitap-joy-light: #F472B6;
+    --snitap-leaf-mid: #16A34A;
+
+    /* Base */
+    --text: #000000;
+    --highlights: #000000;
+    --background: #FAFAFA;
+
+    /* Font */
+    --heading1: bold 4rem/125% "Syne", sans-serif;
+    --heading2: bold 2.5rem/120% "Syne", sans-serif;
+
+    --button-label: normal 1rem/150% "Montserrat", sans-serif;
+    --span: normal 0.75rem/150% "Montserrat", sans-serif;
+}
