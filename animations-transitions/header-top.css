@@ -1,0 +1,27 @@
+.header-top{
+    
+
+
+    & img:first-child{
+        transition: transform 0.2s linear;
+        position: relative;
+        &:hover{
+            transform: rotate(90deg);
+        }
+    }
+
+    & img:nth-child(2){
+        transition: transform 0.2s linear;
+
+        &:hover{
+            transform: rotate(45deg);
+        }
+    }
+
+    & img:nth-child(2)::before{
+        position: absolute;
+        content: url(../assets/Count.svg);
+    }
+    
+}
+

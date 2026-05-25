@@ -1,0 +1,11 @@
+.flex{
+    display: flex;
+}
+
+.gap-16{
+    gap: 1rem;
+}
+
+.margin-16{
+    margin: 1rem;
+}

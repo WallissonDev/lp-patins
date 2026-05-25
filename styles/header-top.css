@@ -1,0 +1,8 @@
+.header-top{
+    justify-content: space-between;
+
+    & img{
+        width: 2rem;
+        height: auto;
+    }
+}
