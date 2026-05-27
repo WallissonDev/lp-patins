@@ -26,9 +26,19 @@ html{
     --background: #FAFAFA;
 
     /* Font */
-    --heading1: bold 4rem/125% "Syne", sans-serif;
-    --heading2: bold 2.5rem/120% "Syne", sans-serif;
+    --heading1: bold 3rem/125% "Syne", sans-serif;
+    --heading2: bold 1.5rem/120% "Syne", sans-serif;
 
     --button-label: normal 1rem/150% "Montserrat", sans-serif;
     --span: normal 0.75rem/150% "Montserrat", sans-serif;
+}
+
+@media (width >= 80rem){
+    :root{
+        --heading1: bold 6rem/125% "Syne", sans-serif;
+        --heading2: bold 2.5rem/120% "Syne", sans-serif;
+
+        --button-label: normal 1rem/150% "Montserrat", sans-serif;
+        --span: normal 0.75rem/150% "Montserrat", sans-serif;
+    }
 }

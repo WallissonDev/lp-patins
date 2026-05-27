@@ -1,0 +1,116 @@
+.hero-section{
+
+    & button{
+        transition: scale 0.3s linear;
+        
+        &:hover{
+            scale: 1.1;
+        }
+    }
+
+    .aside-content > h1{    
+
+        & span{
+            display: inline-block;
+            border: 1px solid green;
+            position: relative;
+            overflow: hidden;
+            width: 300px;
+            height: 50px;
+        }
+
+        & span:after{
+            animation-name: first-word, second-word;
+            animation-duration: 3s;
+            animation-delay: 0s, 3s;
+            animation-timing-function: ease-in;
+            animation-iteration-count: infinite;
+            animation-direction: forwards;
+            animation-fill-mode: none;
+            content: "";
+            position: absolute;
+        }
+
+        
+    }   
+}
+
+@keyframes first-word{
+    0%{
+        content: "alegre";
+        transform: translateY(-100px);
+    }
+
+    50%{
+        transform: translateY(20px);
+    }
+
+    100%{
+        content: "alegre";
+        transform: translateY(-200px);
+    }
+}
+
+@keyframes second-word{
+    0%{
+        content: "divertida";
+        transform: translateY(-10px);
+    }
+
+    50%{
+        transform: translateY(30px);
+    }
+
+    100%{
+        content: "divertida";
+        transform: translateY(-100px);
+    }
+}
+
+/* Animação dos patins */
+
+.patins-container{
+    animation-name: elipse-move;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-timing-function: ease;
+    animation-iteration-count: steps(1);
+    animation-direction: forwards;
+    animation-fill-mode: none;
+
+}
+
+.patins-container > img:nth-child(1){
+    animation-name: elipse-move;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: ease;
+    animation-iteration-count: steps(1);
+    animation-direction: forwards;
+    animation-fill-mode: none;
+}
+
+.patins-container > img:nth-child(2), img:nth-child(3){
+    animation-name: elipse-move;
+    animation-duration: 4s;
+    animation-delay: 0s;
+    animation-timing-function: ease;
+    animation-iteration-count: steps(1);
+    animation-direction: forwards;
+    animation-fill-mode: none;
+}
+
+@keyframes elipse-move{
+
+    0% {
+        transform: translateX(500px);
+    }
+
+    50% {
+        transform: translateX(-30px);
+    }
+
+    100%{
+        transform: translateX(0px);
+    }
+}
