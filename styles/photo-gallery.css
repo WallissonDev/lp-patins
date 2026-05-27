@@ -1,4 +1,17 @@
 .photo-gallery{
+
+    & header{
+        & h1{
+            font: var(--heading1);  
+        }
+
+        & h2{
+            font: var(--heading2);
+            text-transform: uppercase;
+        }
+    }
+
+
     & main{
         display: grid;
         grid-template-columns: repeat(5, 1fr);
