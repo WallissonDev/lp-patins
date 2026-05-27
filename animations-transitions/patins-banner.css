@@ -1,0 +1,30 @@
+.patins-banner-container {
+
+    animation: colorMove 10s linear infinite backwards;
+
+        & > div{
+
+            animation: infiniteMove 4s linear infinite reverse both;
+        }
+}
+
+@keyframes infiniteMove{
+    0%{
+        transform: translateX(0%);
+    }
+
+    100%{
+        transform: translateX(300%);
+    }
+
+}
+
+@keyframes colorMove{
+  0%   { background-color: #FFCD1E; } 
+  16%  { background-color: #06B6D4; } 
+  33%  { background-color: #67E8F9; } 
+  50%  { background-color: #DB2777; } 
+  66%  { background-color: #F472B6; } 
+  83%  { background-color: #16A34A; } 
+  100% { background-color: #FFCD1E; } 
+}

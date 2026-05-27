@@ -1,0 +1,22 @@
+
+.patins-banner-container{
+    margin-block: 2.5rem;
+    display: flex;
+    width: 100%;
+    height: 56px;
+    background-color: rgb(255, 167, 255);
+    overflow: hidden;
+    text-align: center;
+
+    & > div{
+        display: flex;
+    }
+
+    & span{
+        padding-inline: 3rem;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+    
+}
