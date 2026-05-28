@@ -1,3 +1,49 @@
+.color-word{
+
+    & span{
+
+        animation-name: wordMove;
+        animation-duration: 3s;
+        animation-delay: 0s;
+        animation-timing-function: cubic-bezier(1,-0.18,.19,.42);
+        animation-iteration-count: infinite;
+        animation-direction: backwards;
+        animation-fill-mode: none;
+
+    }
+    
+    & span::after{
+        animation-name: wordChange;
+        animation-duration: 12s;
+        animation-delay: 0s;
+        animation-timing-function: ease;
+        animation-iteration-count: infinite;
+        animation-direction: backwards;
+        animation-fill-mode: none;
+    }
+
+}
+    @keyframes wordMove{
+
+        0%{transform: translateY(60px);}
+        33%{transform: translateY(-20px);}
+        66%{ transform: translateY(-10px);}
+        100%{transform: translateY(-80px);}
+    }
+
+    @keyframes wordChange{
+        0%{content: "divertida";
+             color: yellow;}
+        33%{content: "radical"; 
+            color: blue;}
+        66%{content: "saudável";
+            color: red;}
+        100%{content: "alegre";
+            color: green;}        
+    }
+
+
+
 .hero-section{
 
     & button{

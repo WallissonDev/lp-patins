@@ -1,4 +1,42 @@
 .hero-section{
+
+    .color-word{
+        display: inline-block;
+        width: 65%;
+        /* border: 1px solid green; */
+        height: 60px;
+        position: relative;
+        overflow: hidden;           
+    
+        & span{
+            position: absolute;
+            transform: translateY(60px);
+
+            &::after{
+                content: "";
+            }
+        }
+    
+    }
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     justify-content: space-between;
 
 
@@ -48,6 +86,7 @@
 
 
 }
+
 
 .patins-container{
     position: relative;
