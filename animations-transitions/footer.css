@@ -20,8 +20,22 @@ footer{
     }
 
     & div:nth-child(2) > a::after{
-        transition: width 0.6s ease, height 1s ease;
-        
-
+        transition: width 0.6s ease;
     }
+
+
+    .container-social-media{
+
+        & a:nth-child(1):hover, a:nth-child(2):hover, a:nth-child(3):hover, a:nth-child(4):hover{
+
+            & span{
+                padding: 26px;
+            }
+        }
+
+        & span{
+            transition: padding 0.5s ease;
+        }
+    }
+
 }

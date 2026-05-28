@@ -38,7 +38,20 @@ footer{
         }
     }
 
-    .separator{
-        
+    .container-social-media{
+
+        & a{
+            position: relative;
+        }
+
+        & span{
+            position: absolute;
+            background-color: var(--snitap-sun);
+            border-radius: 50%;
+            z-index: -1;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
     }
 }
