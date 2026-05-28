@@ -37,15 +37,17 @@
                 padding: 1rem;
                 width: 4rem;
                 height: 4rem;
-                position: absolute;
-                transform: translateY(45rem);
-                right: 16rem;
+                margin-right: 1rem;
+                /* position: absolute; */
+                /* transform: translateY(45rem); */
             }
 
             & p{
+                display: flex;
+                align-items: center;
                 position: absolute;
                 transform: translateY(45rem);
-                right: 3rem;
+                right: 2rem;
             }
 
         }

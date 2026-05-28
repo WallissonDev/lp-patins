@@ -5,7 +5,7 @@
             transition: box-shadow 0.2s linear;
             
 
-            & img, p{
+            & p{
                 transition: transform 0.2s linear;
             }
 
@@ -16,14 +16,8 @@
 
         & div:hover{
             box-shadow: inset 0px -70px 40px -30px rgba(0, 0, 0, 0.576);
-
-
-            & img{
-                transform: translateY(36rem);
-            }
-
             & p{
-                transform: translateY(37.3rem);
+                transform: translateY(36rem)
             }
         }
     }
