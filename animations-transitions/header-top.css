@@ -1,19 +1,18 @@
 .header-top{
-    
 
-
-    & div:first-child > img{
-        transition: transform 0.2s linear;
+    & .logo-spin > img{
+        transition: transform 0.5s linear;
         
 
         &:hover{
-            transform: rotate(90deg);
+            transform: rotate(180deg);
         }
     }
 
     & div:nth-child(2) > img{
         transition: transform 0.2s linear;
         position: relative;
+
         &:hover{
             transform: rotate(-15deg);
         }

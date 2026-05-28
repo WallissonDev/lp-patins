@@ -1,0 +1,13 @@
+footer{
+    margin-inline: 2rem;
+    margin-top: 6rem;
+
+
+    .logo-spin > img{
+        transition: transform 0.5s linear;
+
+        &:hover{
+            transform: rotate(180deg);
+        }
+    }
+}
