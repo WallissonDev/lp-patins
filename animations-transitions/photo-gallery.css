@@ -22,3 +22,30 @@
         }
     }
 }
+
+@media (width < 80rem){
+    .photo-gallery{
+        & main{
+
+            & div{
+                transition: box-shadow 0.2s linear;
+                
+
+                & p{
+                    transition: transform 0.2s linear;
+                }
+
+
+            }
+
+            
+
+            & div:hover{
+                box-shadow: inset 0px -70px 40px -30px rgba(0, 0, 0, 0.576);
+                & p{
+                    transform: translateY(16rem)
+                }
+            }
+        }
+    }
+}
